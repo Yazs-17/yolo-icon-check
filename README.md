@@ -12,12 +12,12 @@ pyside6
 ### 展示文件
 
 ```
-main_images.py
-main_
+:temp
 ```
 
 ### 运行测试
 
 ```
+:temp
 ```
 
