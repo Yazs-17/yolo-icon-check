@@ -4,20 +4,19 @@
 
 ### 一些配置
 
-```
-python=3.10
-pyside6
-```
+python env for yolov11 > ./requirements-yolo.txt
+
+python env for label > ./requirements-label.txt
 
 ### 展示文件
 
 ```
-:temp
+:temp - TODO
 ```
 
 ### 运行测试
 
 ```
-:temp
+:temp - TODO
 ```
 
